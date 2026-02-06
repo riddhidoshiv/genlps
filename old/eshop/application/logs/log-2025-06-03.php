@@ -1,0 +1,30 @@
+<?php defined('BASEPATH') OR exit('No direct script access allowed'); ?>
+
+ERROR - 2025-06-03 07:32:46 --> 404 Page Not Found: Uploads/media
+ERROR - 2025-06-03 07:32:48 --> 404 Page Not Found: Uploads/media
+ERROR - 2025-06-03 07:32:48 --> 404 Page Not Found: Uploads/media
+ERROR - 2025-06-03 07:32:52 --> 404 Page Not Found: Uploads/media
+ERROR - 2025-06-03 07:32:55 --> 404 Page Not Found: Uploads/media
+ERROR - 2025-06-03 07:32:58 --> 404 Page Not Found: Uploads/media
+ERROR - 2025-06-03 07:33:05 --> 404 Page Not Found: Uploads/media
+ERROR - 2025-06-03 07:33:07 --> 404 Page Not Found: Uploads/media
+ERROR - 2025-06-03 07:33:10 --> 404 Page Not Found: Uploads/media
+ERROR - 2025-06-03 07:33:10 --> 404 Page Not Found: Uploads/media
+ERROR - 2025-06-03 07:33:11 --> 404 Page Not Found: Uploads/media
+ERROR - 2025-06-03 07:33:15 --> 404 Page Not Found: Uploads/media
+ERROR - 2025-06-03 07:33:21 --> 404 Page Not Found: Uploads/media
+ERROR - 2025-06-03 07:33:24 --> 404 Page Not Found: Uploads/media
+ERROR - 2025-06-03 07:33:27 --> 404 Page Not Found: Uploads/media
+ERROR - 2025-06-03 07:33:53 --> 404 Page Not Found: Uploads/media
+ERROR - 2025-06-03 07:33:54 --> 404 Page Not Found: Uploads/media
+ERROR - 2025-06-03 07:33:55 --> 404 Page Not Found: Uploads/media
+ERROR - 2025-06-03 07:33:55 --> 404 Page Not Found: Uploads/media
+ERROR - 2025-06-03 07:33:57 --> 404 Page Not Found: Uploads/media
+ERROR - 2025-06-03 07:33:57 --> 404 Page Not Found: Uploads/media
+ERROR - 2025-06-03 07:34:00 --> 404 Page Not Found: Uploads/media
+ERROR - 2025-06-03 07:34:04 --> 404 Page Not Found: Uploads/media
+ERROR - 2025-06-03 07:34:04 --> 404 Page Not Found: Uploads/media
+ERROR - 2025-06-03 07:34:07 --> 404 Page Not Found: Uploads/media
+ERROR - 2025-06-03 07:34:07 --> 404 Page Not Found: Uploads/media
+ERROR - 2025-06-03 07:34:09 --> 404 Page Not Found: Uploads/media
+ERROR - 2025-06-03 07:34:12 --> 404 Page Not Found: Uploads/media

@@ -1,0 +1,37 @@
+<?php defined('BASEPATH') OR exit('No direct script access allowed'); ?>
+
+ERROR - 2024-02-27 15:32:55 --> 404 Page Not Found: Uploads/media
+ERROR - 2024-02-27 15:32:55 --> 404 Page Not Found: Uploads/media
+ERROR - 2024-02-27 15:32:55 --> 404 Page Not Found: Uploads/media
+ERROR - 2024-02-27 15:33:00 --> 404 Page Not Found: Uploads/media
+ERROR - 2024-02-27 15:33:03 --> 404 Page Not Found: Uploads/media
+ERROR - 2024-02-27 15:33:06 --> 404 Page Not Found: Uploads/media
+ERROR - 2024-02-27 15:33:13 --> 404 Page Not Found: Uploads/media
+ERROR - 2024-02-27 15:33:15 --> 404 Page Not Found: Uploads/media
+ERROR - 2024-02-27 15:33:18 --> 404 Page Not Found: Uploads/media
+ERROR - 2024-02-27 15:33:26 --> 404 Page Not Found: Uploads/media
+ERROR - 2024-02-27 15:33:27 --> 404 Page Not Found: Uploads/media
+ERROR - 2024-02-27 15:33:30 --> 404 Page Not Found: Uploads/media
+ERROR - 2024-02-27 15:33:37 --> 404 Page Not Found: Uploads/media
+ERROR - 2024-02-27 15:33:39 --> 404 Page Not Found: Uploads/media
+ERROR - 2024-02-27 15:33:43 --> 404 Page Not Found: Uploads/media
+ERROR - 2024-02-27 15:33:44 --> 404 Page Not Found: Uploads/media
+ERROR - 2024-02-27 15:33:45 --> 404 Page Not Found: Uploads/media
+ERROR - 2024-02-27 15:33:45 --> 404 Page Not Found: Uploads/media
+ERROR - 2024-02-27 15:33:46 --> 404 Page Not Found: Uploads/media
+ERROR - 2024-02-27 15:33:46 --> 404 Page Not Found: Uploads/media
+ERROR - 2024-02-27 15:33:46 --> 404 Page Not Found: Uploads/media
+ERROR - 2024-02-27 15:33:51 --> 404 Page Not Found: Uploads/media
+ERROR - 2024-02-27 15:33:54 --> 404 Page Not Found: Uploads/media
+ERROR - 2024-02-27 15:33:56 --> 404 Page Not Found: Uploads/media
+ERROR - 2024-02-27 15:33:56 --> 404 Page Not Found: Uploads/media
+ERROR - 2024-02-27 15:34:04 --> 404 Page Not Found: Uploads/media
+ERROR - 2024-02-27 15:34:04 --> 404 Page Not Found: Uploads/media
+ERROR - 2024-02-27 15:34:04 --> 404 Page Not Found: Uploads/media
+ERROR - 2024-02-27 15:34:09 --> 404 Page Not Found: Uploads/media
+ERROR - 2024-02-27 15:34:09 --> 404 Page Not Found: Uploads/media
+ERROR - 2024-02-27 15:34:33 --> 404 Page Not Found: Uploads/media
+ERROR - 2024-02-27 15:34:33 --> 404 Page Not Found: Uploads/media
+ERROR - 2024-02-27 15:34:35 --> 404 Page Not Found: Uploads/media
+ERROR - 2024-02-27 15:34:36 --> 404 Page Not Found: Uploads/media
+ERROR - 2024-02-27 15:34:39 --> 404 Page Not Found: Uploads/media
