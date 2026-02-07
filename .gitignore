@@ -2,5 +2,9 @@
 /vendor
 /node_modules
 /storage
+/public/storage
 /public/uploads
+*.zip
+*.sql
 *.log
+*.tar
